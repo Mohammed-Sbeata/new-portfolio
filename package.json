@@ -6,6 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "build:gh": "cross-env GITHUB_PAGES=true next build",
+    "deploy:gh": "npm run build:gh && touch out/.nojekyll && gh-pages -d out -b gh-pages --dotfiles",
     "start": "next start",
     "lint": "eslint"
   },
