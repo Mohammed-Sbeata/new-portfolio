@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Syne, Manrope, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { asset } from "@/lib/asset";
 
 const display = Syne({
   variable: "--font-display",
@@ -26,9 +27,9 @@ export const metadata: Metadata = {
     "Portfolio of Eng.Mohammed Sbeata — Software Engineer & Full Stack Developer crafting web, mobile, and API-driven products.",
   icons: {
     icon: [
-      { url: "/favicon.ico", sizes: "32x32" },
-      { url: "/favicon.png", type: "image/png", sizes: "32x32" },
-      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: asset("/favicon.ico"), sizes: "32x32" },
+      { url: asset("/favicon.png"), type: "image/png", sizes: "32x32" },
+      { url: asset("/favicon.svg"), type: "image/svg+xml" },
     ],
   },
   openGraph: {

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 
 type OrgLogoProps = {
   src: string;
@@ -13,7 +14,7 @@ export function OrgLogo({ src, alt, size = 56 }: OrgLogoProps) {
       style={{ width: size, height: size }}
     >
       <Image
-        src={src}
+        src={asset(src)}
         alt={alt}
         fill
         sizes={`${size}px`}

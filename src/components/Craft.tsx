@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { profile, skills } from "@/data/projects";
+import { asset } from "@/lib/asset";
 
 export function Craft() {
   return (
@@ -9,7 +10,7 @@ export function Craft() {
           <div className="mb-8 flex items-center gap-5">
             <div className="relative h-20 w-20 overflow-hidden rounded-full ring-2 ring-signal-bright/40 ring-offset-4 ring-offset-paper">
               <Image
-                src={profile.avatar}
+                src={asset(profile.avatar)}
                 alt={profile.name}
                 fill
                 sizes="80px"

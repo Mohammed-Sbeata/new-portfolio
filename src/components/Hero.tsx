@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { profile } from "@/data/projects";
+import { asset } from "@/lib/asset";
 
 export function Hero() {
   return (
@@ -9,7 +10,7 @@ export function Hero() {
     >
       <div className="absolute inset-0 md:inset-y-0 md:left-[36%] md:right-0">
         <Image
-          src="/mohammed.png"
+          src={asset("/mohammed.png")}
           alt={profile.name}
           fill
           priority

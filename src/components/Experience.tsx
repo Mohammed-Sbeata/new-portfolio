@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { experiences, type ExperienceMedia } from "@/data/experience";
 import { OrgLogo } from "@/components/OrgLogo";
+import { asset } from "@/lib/asset";
 
 function ExperienceGallery({
   gallery,
@@ -21,7 +22,7 @@ function ExperienceGallery({
           {first ? (
             <div className="relative min-h-[240px] overflow-hidden rounded-2xl border border-ink/10 bg-ink/5 aspect-[4/3] md:min-h-[320px]">
               <Image
-                src={first.src}
+                src={asset(first.src)}
                 alt={first.alt}
                 fill
                 sizes="(max-width: 768px) 100vw, 480px"
@@ -32,7 +33,7 @@ function ExperienceGallery({
           {second ? (
             <div className="relative min-h-[240px] overflow-hidden rounded-2xl border border-ink/10 bg-ink/5 aspect-[4/3] md:min-h-[320px]">
               <Image
-                src={second.src}
+                src={asset(second.src)}
                 alt={second.alt}
                 fill
                 sizes="(max-width: 768px) 100vw, 480px"
@@ -50,7 +51,7 @@ function ExperienceGallery({
                 className="relative aspect-[16/9] overflow-hidden rounded-2xl border border-ink/10 bg-ink/5 md:aspect-[2.2/1]"
               >
                 <Image
-                  src={item.src}
+                  src={asset(item.src)}
                   alt={item.alt}
                   fill
                   sizes="(max-width: 768px) 100vw, 960px"
@@ -76,7 +77,7 @@ function ExperienceGallery({
     <figure className="mt-7 overflow-hidden rounded-2xl border border-ink/10 bg-ink/5">
       <div className="relative aspect-[16/9] w-full md:aspect-[2/1]">
         <Image
-          src={fallback.src}
+          src={asset(fallback.src)}
           alt={fallback.alt}
           fill
           sizes="(max-width: 768px) 100vw, 960px"
